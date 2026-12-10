@@ -1,6 +1,11 @@
 {
   "name": "playcode",
   "displayName": "playcode",
+  "publisher": "RaianIbnFaiz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raianibnfaiz9/playcode-vscode-extension.git"
+  },
   "description": "Remove extra spaces and blank lines, and stay focused with a timer.",
   "version": "0.0.1",
   "engines": {
